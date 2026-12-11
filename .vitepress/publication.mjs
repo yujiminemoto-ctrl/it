@@ -1,0 +1,51 @@
+export const pages = {
+  '/': 'published',
+  '/guide/': 'published',
+  '/guide/admin-mindset': 'published',
+  '/guide/learning-path': 'published',
+  '/network/': 'published',
+  '/network/basic-structure': 'published',
+  '/network/ip-address': 'published',
+  '/network/subnet-mask-cidr': 'published',
+  '/network/vlan': 'published',
+  '/network/routing': 'published',
+  '/network/firewall': 'published',
+  '/network/dns': 'published',
+  '/network/dhcp': 'published',
+  '/windows/': 'published',
+  '/windows/active-directory': 'draft',
+  '/windows/ad-objects': 'draft',
+  '/windows/gpo': 'published',
+  '/windows/registry': 'published',
+  '/windows/administrator-privileges': 'published',
+  '/windows/command-prompt': 'published',
+  '/windows/powershell': 'published',
+  '/windows/windows-services': 'published',
+  '/windows/event-viewer': 'published',
+  '/windows/device-manager': 'published',
+  '/windows/bitlocker': 'published',
+  '/windows/remote-desktop': 'published',
+  '/windows/mail-profile': 'published',
+  '/windows/windows-update': 'published',
+  '/windows/wsus': 'published',
+  '/cloud/': 'published',
+  '/cloud/microsoft-365': 'draft',
+  '/cloud/intune': 'draft',
+  '/operations/': 'published',
+  '/operations/troubleshooting': 'draft',
+  '/glossary': 'draft',
+  '/network/ports-tcp-udp': 'published',
+  '/network/network-troubleshooting': 'planned',
+  '/windows/tpm': 'planned',
+  '/network/vpn': 'planned',
+  '/windows/event-log-investigation': 'planned',
+  '/windows/mail-account-settings': 'planned',
+  '/windows/outlook-data-files': 'planned',
+  '/cloud/entra-id': 'planned'
+}
+
+export const stateLabel = { draft: '作成中', planned: '準備中' }
+export const pageStatus = (route) => pages[route] ?? 'draft'
+export const canVisit = (route, development) =>
+  pageStatus(route) === 'published' || (development && pageStatus(route) === 'draft')
+export const sourceFor = (route) => route.slice(1) + (route.endsWith('/') ? 'index.md' : '.md')

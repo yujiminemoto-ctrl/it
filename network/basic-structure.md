@@ -148,6 +148,6 @@ lastUpdated: false
 
 ## 関連ページ
 
-<div class="related-pages network-related-pages"><a href="./ip-address"><span>ネットワーク</span><strong>IPアドレス</strong><p>通信相手を識別する番号とネットワーク設定</p></a><a href="./dhcp"><span>ネットワーク</span><strong>DHCP</strong><p>端末へネットワーク設定を自動配布する仕組み</p></a><a href="./dns"><span>ネットワーク</span><strong>DNS</strong><p>名前から接続先のIPアドレスを調べる仕組み</p></a><div class="is-pending"><span>準備中</span><strong>ルーティング</strong><p>異なるネットワーク間の通信経路</p></div><div class="is-pending"><span>準備中</span><strong>ネットワークトラブルシューティング</strong><p>通信障害を順番に切り分ける方法</p></div></div>
+<div class="related-pages network-related-pages"><a href="./ip-address"><span>ネットワーク</span><strong>IPアドレス</strong><p>通信相手を識別する番号とネットワーク設定</p></a><a href="./dhcp"><span>ネットワーク</span><strong>DHCP</strong><p>端末へネットワーク設定を自動配布する仕組み</p></a><a href="./dns"><span>ネットワーク</span><strong>DNS</strong><p>名前から接続先のIPアドレスを調べる仕組み</p></a><a href="./routing"><span>ネットワーク</span><strong>ルーティング</strong><p>異なるネットワーク間の通信経路</p></a><PublicationLink page="/network/network-troubleshooting"><span>ネットワーク</span><strong>ネットワークトラブルシューティング</strong><p>通信障害を順番に切り分ける方法</p></PublicationLink></div>
 
 <p class="network-last-updated">最終更新：2026/08/17</p>

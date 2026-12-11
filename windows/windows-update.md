@@ -132,6 +132,6 @@ Windowsが動作中に使用しているファイルやシステムの一部は�
 
 ## 関連ページ
 
-<div class="related-pages windows-update-related"><a href="./wsus"><span>Windows・認証基盤</span><strong>WSUS</strong><p>社内でWindows更新を集中管理する仕組み</p></a><a href="./gpo"><span>Windows・認証基盤</span><strong>グループポリシー</strong><p>Windows端末へ設定を適用する仕組み</p></a><a href="../cloud/intune"><span>クラウド・端末管理</span><strong>Microsoft Intune</strong><p>クラウドから端末と更新方針を管理する仕組み</p></a><a href="../operations/troubleshooting"><span>運用・障害対応</span><strong>Windowsトラブルシューティング</strong><p>問題の影響範囲と原因を順番に切り分ける方法</p></a></div>
+<div class="related-pages windows-update-related"><a href="./wsus"><span>Windows・認証基盤</span><strong>WSUS</strong><p>社内でWindows更新を集中管理する仕組み</p></a><a href="./gpo"><span>Windows・認証基盤</span><strong>グループポリシー</strong><p>Windows端末へ設定を適用する仕組み</p></a><PublicationLink page="/cloud/intune"><span>クラウド・端末管理</span><strong>Microsoft Intune</strong><p>クラウドから端末と更新方針を管理する仕組み</p></PublicationLink><PublicationLink page="/operations/troubleshooting"><span>運用・障害対応</span><strong>Windowsトラブルシューティング</strong><p>問題の影響範囲と原因を順番に切り分ける方法</p></PublicationLink></div>
 
 <p class="windows-update-last-updated">最終更新：2026/08/24</p>

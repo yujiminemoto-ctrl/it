@@ -154,6 +154,6 @@ lastUpdated: false
 
 ## 関連ページ
 
-<div class="related-pages registry-related-pages"><a href="./gpo"><span>Windows・認証基盤</span><strong>グループポリシー</strong><p>端末の設定をまとめて適用する仕組み</p></a><a href="./windows-update"><span>Windows・認証基盤</span><strong>Windows Update</strong><p>Windowsの更新を確認・適用する仕組み</p></a><a href="../operations/troubleshooting"><span>運用・障害対応</span><strong>Windowsトラブルシューティング</strong><p>問題の原因を順番に切り分ける方法</p></a><a href="../cloud/intune"><span>クラウド・端末管理</span><strong>Microsoft Intune</strong><p>管理対象端末に設定を適用する仕組み</p></a><a href="./active-directory"><span>Windows・認証基盤</span><strong>Active Directory</strong><p>ユーザーと端末を管理する認証基盤</p></a></div>
+<div class="related-pages registry-related-pages"><a href="./gpo"><span>Windows・認証基盤</span><strong>グループポリシー</strong><p>端末の設定をまとめて適用する仕組み</p></a><a href="./windows-update"><span>Windows・認証基盤</span><strong>Windows Update</strong><p>Windowsの更新を確認・適用する仕組み</p></a><PublicationLink page="/operations/troubleshooting"><span>運用・障害対応</span><strong>Windowsトラブルシューティング</strong><p>問題の原因を順番に切り分ける方法</p></PublicationLink><PublicationLink page="/cloud/intune"><span>クラウド・端末管理</span><strong>Microsoft Intune</strong><p>管理対象端末に設定を適用する仕組み</p></PublicationLink><PublicationLink page="/windows/active-directory"><span>Windows・認証基盤</span><strong>Active Directory</strong><p>ユーザーと端末を管理する認証基盤</p></PublicationLink></div>
 
 <p class="registry-last-updated">最終更新：2026/09/18</p>

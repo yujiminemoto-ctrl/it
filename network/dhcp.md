@@ -149,6 +149,6 @@ DHCPの仕組みを理解したうえで、管理者は配布設定とクライ�
 
 ## 関連ページ
 
-<div class="related-pages dhcp-related-pages"><a href="./dns"><span>ネットワーク</span><strong>DNS</strong><p>名前から接続先を見つける仕組み</p></a><a href="./ip-address"><span>ネットワーク</span><strong>IPアドレス</strong><p>端末や通信先を識別するアドレスの基本</p></a><a href="../windows/active-directory"><span>Windows・認証基盤</span><strong>Active Directory</strong><p>社内のユーザーとコンピューターを管理する認証基盤</p></a><a href="../operations/troubleshooting"><span>運用・障害対応</span><strong>ネットワークトラブルシューティング</strong><p>接続できない原因を順序立てて切り分ける方法</p></a></div>
+<div class="related-pages dhcp-related-pages"><a href="./dns"><span>ネットワーク</span><strong>DNS</strong><p>名前から接続先を見つける仕組み</p></a><a href="./ip-address"><span>ネットワーク</span><strong>IPアドレス</strong><p>端末や通信先を識別するアドレスの基本</p></a><PublicationLink page="/windows/active-directory"><span>Windows・認証基盤</span><strong>Active Directory</strong><p>社内のユーザーとコンピューターを管理する認証基盤</p></PublicationLink><PublicationLink page="/operations/troubleshooting"><span>運用・障害対応</span><strong>ネットワークトラブルシューティング</strong><p>接続できない原因を順序立てて切り分ける方法</p></PublicationLink></div>
 
 <p class="dhcp-last-updated">最終更新：2026/08/10</p>

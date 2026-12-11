@@ -163,6 +163,6 @@ lastUpdated: false
 
 ## 関連ページ
 
-<div class="related-pages"><a href="./windows-services"><strong>Windowsサービス</strong><p>バックグラウンドで動作するサービスの基本</p></a><a href="./windows-update"><strong>Windows Update</strong><p>Windows更新の仕組みと確認方法</p></a><a href="./powershell"><strong>PowerShell</strong><p>Windowsの状態をコマンドで確認する基本</p></a><a href="./administrator-privileges"><strong>管理者権限</strong><p>管理操作と安全な権限の使い方</p></a><a href="../operations/troubleshooting"><strong>Windowsトラブルシューティング</strong><p>問題の原因を順番に切り分ける方法</p></a><a aria-disabled="true"><strong>Windowsログの詳細調査</strong><p>準備中</p></a></div>
+<div class="related-pages"><a href="./windows-services"><strong>Windowsサービス</strong><p>バックグラウンドで動作するサービスの基本</p></a><a href="./windows-update"><strong>Windows Update</strong><p>Windows更新の仕組みと確認方法</p></a><a href="./powershell"><strong>PowerShell</strong><p>Windowsの状態をコマンドで確認する基本</p></a><a href="./administrator-privileges"><strong>管理者権限</strong><p>管理操作と安全な権限の使い方</p></a><PublicationLink page="/operations/troubleshooting"><strong>Windowsトラブルシューティング</strong><p>問題の原因を順番に切り分ける方法</p></PublicationLink><PublicationLink page="/windows/event-log-investigation"><strong>Windowsログの詳細調査</strong></PublicationLink></div>
 
 <p class="registry-last-updated">最終更新：2026/11/06</p>

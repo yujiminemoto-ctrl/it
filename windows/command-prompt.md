@@ -148,6 +148,6 @@ lastUpdated: false
 
 ## 関連ページ
 
-<div class="related-pages"><a href="../network/ip-address"><strong>IPアドレス</strong><p>端末のネットワーク設定を確認する基本</p></a><a href="../network/dns"><strong>DNS</strong><p>名前からIPアドレスを調べる仕組み</p></a><a href="../network/basic-structure"><strong>ネットワークの基本構成</strong><p>端末から接続先までの構成を理解する基本</p></a><a href="./administrator-privileges"><strong>管理者権限</strong><p>昇格と安全な管理作業の考え方</p></a><a href="./powershell"><strong>PowerShell</strong><p>cmdletとオブジェクトを使うWindows管理の基本</p></a><a href="../operations/troubleshooting"><strong>Windowsトラブルシューティング</strong><p>問題の原因を順番に切り分ける方法</p></a></div>
+<div class="related-pages"><a href="../network/ip-address"><strong>IPアドレス</strong><p>端末のネットワーク設定を確認する基本</p></a><a href="../network/dns"><strong>DNS</strong><p>名前からIPアドレスを調べる仕組み</p></a><a href="../network/basic-structure"><strong>ネットワークの基本構成</strong><p>端末から接続先までの構成を理解する基本</p></a><a href="./administrator-privileges"><strong>管理者権限</strong><p>昇格と安全な管理作業の考え方</p></a><a href="./powershell"><strong>PowerShell</strong><p>cmdletとオブジェクトを使うWindows管理の基本</p></a><PublicationLink page="/operations/troubleshooting"><strong>Windowsトラブルシューティング</strong><p>問題の原因を順番に切り分ける方法</p></PublicationLink></div>
 
 <p class="registry-last-updated">最終更新：2026/10/14</p>

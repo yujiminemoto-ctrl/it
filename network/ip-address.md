@@ -136,6 +136,6 @@ CIDR表記は、サブネットマスクを短く表した書き方です。環�
 
 ## 関連ページ
 
-<div class="related-pages ip-related-pages"><a href="./dhcp"><span>ネットワーク</span><strong>DHCP</strong><p>ネットワーク設定を自動配布する仕組み</p></a><a href="./dns"><span>ネットワーク</span><strong>DNS</strong><p>名前から接続先を見つける仕組み</p></a><a href="../operations/troubleshooting"><span>運用・障害対応</span><strong>ネットワークトラブルシューティング</strong><p>接続できない原因を順序立てて確認する方法</p></a><a href="../windows/active-directory"><span>Windows・認証基盤</span><strong>Active Directory</strong><p>社内のユーザーとコンピューターを管理する認証基盤</p></a></div>
+<div class="related-pages ip-related-pages"><a href="./dhcp"><span>ネットワーク</span><strong>DHCP</strong><p>ネットワーク設定を自動配布する仕組み</p></a><a href="./dns"><span>ネットワーク</span><strong>DNS</strong><p>名前から接続先を見つける仕組み</p></a><PublicationLink page="/operations/troubleshooting"><span>運用・障害対応</span><strong>ネットワークトラブルシューティング</strong><p>接続できない原因を順序立てて確認する方法</p></PublicationLink><PublicationLink page="/windows/active-directory"><span>Windows・認証基盤</span><strong>Active Directory</strong><p>社内のユーザーとコンピューターを管理する認証基盤</p></PublicationLink></div>
 
 <p class="ip-last-updated">最終更新：2026/08/14</p>

@@ -236,6 +236,6 @@ DNSの仕組みを理解したうえで、管理者は変更前の確認から�
 
 ## 関連ページ
 
-<div class="related-pages dns-related-pages"><a href="./ip-address"><span>ネットワーク</span><strong>IPアドレス</strong><p>通信先を識別するためのアドレスの基本</p></a><a href="./dhcp"><span>ネットワーク</span><strong>DHCP</strong><p>IPアドレスやDNSサーバー情報を自動配布する仕組み</p></a><a href="../windows/active-directory"><span>Windows・認証基盤</span><strong>Active Directory</strong><p>DNSを利用してドメイン内のサービスを見つける認証基盤</p></a><a href="../operations/troubleshooting"><span>運用・障害対応</span><strong>ネットワークトラブルシューティング</strong><p>接続できない原因を順序立てて切り分ける方法</p></a></div>
+<div class="related-pages dns-related-pages"><a href="./ip-address"><span>ネットワーク</span><strong>IPアドレス</strong><p>通信先を識別するためのアドレスの基本</p></a><a href="./dhcp"><span>ネットワーク</span><strong>DHCP</strong><p>IPアドレスやDNSサーバー情報を自動配布する仕組み</p></a><PublicationLink page="/windows/active-directory"><span>Windows・認証基盤</span><strong>Active Directory</strong><p>DNSを利用してドメイン内のサービスを見つける認証基盤</p></PublicationLink><PublicationLink page="/operations/troubleshooting"><span>運用・障害対応</span><strong>ネットワークトラブルシューティング</strong><p>接続できない原因を順序立てて切り分ける方法</p></PublicationLink></div>
 
 <p class="dns-last-updated">最終更新：2026/08/06</p>

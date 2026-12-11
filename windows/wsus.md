@@ -235,6 +235,6 @@ WSUSの目的は、更新ファイルを社内に置くことだけではあり�
 
 <div class="related-pages">
 <a href="./gpo"><span>Windows Server</span><strong>グループポリシー</strong><p>クライアントへWSUS接続先や更新設定を配布する仕組み</p></a>
-<a href="../cloud/intune"><span>クラウド・端末管理</span><strong>Microsoft Intune</strong><p>クラウドから端末と更新ポリシーを管理する方法</p></a>
+<PublicationLink page="/cloud/intune"><span>クラウド・端末管理</span><strong>Microsoft Intune</strong><p>クラウドから端末と更新ポリシーを管理する方法</p></PublicationLink>
 <a href="../network/dns"><span>ネットワーク</span><strong>DNS</strong><p>クライアントがWSUSサーバーへ接続するための名前解決</p></a>
 </div>

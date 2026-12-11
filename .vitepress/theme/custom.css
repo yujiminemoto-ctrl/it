@@ -5,6 +5,285 @@
   --portal-purple: #7c3aed;
 }
 
+/* ファイアウォールの接続図 */
+.firewall-page .fw-figure {
+  --fw-wire: var(--vp-c-text-2);
+  margin: 20px 0;
+  padding: clamp(12px, 2vw, 24px);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  text-align: center;
+}
+
+.firewall-page .fw-node {
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  overflow-wrap: anywhere;
+}
+
+.firewall-page .fw-boundary {
+  border-color: #b96821;
+  background: color-mix(in srgb, #d88438 15%, var(--vp-c-bg));
+}
+
+.firewall-page .fw-placement {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+}
+
+.firewall-page .fw-placement > .fw-node {
+  position: relative;
+  width: min(100%, 320px);
+}
+
+.firewall-page .fw-placement > .fw-node:not(:first-child)::before,
+.firewall-page .fw-hosts > .fw-node::before {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  height: 16px;
+  border-left: 2px solid var(--fw-wire);
+  content: "";
+}
+
+.firewall-page .fw-hosts {
+  position: relative;
+  display: grid;
+  width: min(100%, 600px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding-top: 16px;
+}
+
+.firewall-page .fw-hosts::before {
+  position: absolute;
+  inset: -16px calc(25% - 3px) auto;
+  height: 16px;
+  border-bottom: 2px solid var(--fw-wire);
+  background: linear-gradient(var(--fw-wire), var(--fw-wire)) center / 2px 100% no-repeat;
+  content: "";
+}
+
+.firewall-page .fw-hosts > .fw-node {
+  position: relative;
+}
+
+.firewall-page .fw-hosts span {
+  display: block;
+  margin-top: 6px;
+  padding: 4px;
+  border: 1px solid #5486d1;
+  border-radius: 6px;
+  background: color-mix(in srgb, #5486d1 15%, var(--vp-c-bg));
+}
+
+.firewall-page .fw-destination {
+  margin: 0 0 12px;
+}
+
+.firewall-page .fw-route {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) 28px minmax(0, 1fr) 28px minmax(0, 1fr);
+  align-items: center;
+  padding-block: 8px;
+}
+
+.firewall-page .fw-route + .fw-route {
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.firewall-page .fw-route.is-allowed {
+  --fw-wire: light-dark(#227544, #7cd7a0);
+}
+
+.firewall-page .fw-route.is-blocked {
+  --fw-wire: light-dark(#ae3943, #ff9299);
+}
+
+.firewall-page .fw-figure {
+  color-scheme: light;
+}
+
+.dark .firewall-page .fw-figure,
+.firewall-page.dark .fw-figure {
+  color-scheme: dark;
+}
+
+.firewall-page .fw-result {
+  color: var(--fw-wire);
+}
+
+.firewall-page .fw-arrow {
+  position: relative;
+  height: 0;
+  border-top: 2px solid var(--fw-wire);
+}
+
+.firewall-page .fw-arrow::after {
+  position: absolute;
+  top: -5px;
+  right: 0;
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  border-top: 2px solid var(--fw-wire);
+  border-right: 2px solid var(--fw-wire);
+  content: "";
+}
+
+@media (max-width: 640px) {
+  .firewall-page .fw-route {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .firewall-page .fw-arrow {
+    justify-self: center;
+    height: 16px;
+    border-top: 0;
+    border-left: 2px solid var(--fw-wire);
+  }
+
+  .firewall-page .fw-arrow::after {
+    top: auto;
+    bottom: 0;
+    right: -2.5px;
+    transform: rotate(135deg);
+  }
+}
+
+/* VLANの接続図 */
+.vlan-page .vlan-diagram {
+  --vlan-wire: var(--vp-c-text-2);
+  --vlan-gap: 8px;
+  --vlan-cable: 20px;
+  margin: 20px 0;
+  padding: clamp(8px, 2vw, 20px);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  text-align: center;
+  font-size: .875rem;
+  line-height: 1.4;
+}
+
+.vlan-page .vlan-diagram__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--vlan-gap);
+}
+
+.vlan-page .vlan-diagram__grid--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.vlan-page .vlan-diagram__switch {
+  padding: 8px var(--vlan-gap) 0;
+  border-radius: 8px;
+  background: var(--vp-c-default-soft);
+  box-shadow: inset 0 0 0 1px var(--vp-c-divider);
+}
+
+.vlan-page .vlan-diagram__switch > strong {
+  display: block;
+  padding-block: 4px 8px;
+}
+
+.vlan-page .vlan-diagram .is-vlan-10 {
+  --vlan-accent: #5486d1;
+}
+
+.vlan-page .vlan-diagram .is-vlan-20 {
+  --vlan-accent: #368d88;
+}
+
+.vlan-page .vlan-diagram__port,
+.vlan-page .vlan-diagram__pc,
+.vlan-page .vlan-diagram__group {
+  padding: 4px 2px;
+  border: 1px solid var(--vlan-accent);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--vlan-accent) 13%, var(--vp-c-bg));
+  font-size: .8125rem;
+}
+
+.vlan-page .vlan-diagram__devices {
+  padding: var(--vlan-cable) var(--vlan-gap) 0;
+}
+
+.vlan-page .vlan-diagram__pc,
+.vlan-page .vlan-diagram__endpoint,
+.vlan-page .vlan-diagram__monitor {
+  position: relative;
+}
+
+.vlan-page .vlan-diagram__pc::before,
+.vlan-page .vlan-diagram__endpoint::before {
+  position: absolute;
+  left: 50%;
+  height: var(--vlan-cable);
+  border-left: 2px solid var(--vlan-wire);
+  content: "";
+}
+
+.vlan-page .vlan-diagram__pc::before {
+  bottom: calc(100% + 1px);
+}
+
+.vlan-page .vlan-diagram__monitor {
+  display: block;
+  width: 19px;
+  height: 12px;
+  margin: 2px auto 5px;
+  border: 1.5px solid currentColor;
+  border-radius: 2px;
+}
+
+.vlan-page .vlan-diagram__monitor::after {
+  position: absolute;
+  inset: auto 4px -4px;
+  border-bottom: 1.5px solid currentColor;
+  content: "";
+}
+
+.vlan-page .vlan-diagram__group {
+  grid-column: span 2;
+  font-weight: 700;
+}
+
+.vlan-page .vlan-diagram__trunk::after {
+  display: block;
+  width: calc(50% + var(--vlan-gap) / 2 + 2px);
+  margin: 6px auto 0;
+  border-top: 2px solid var(--vlan-wire);
+  content: "";
+}
+
+.vlan-page .vlan-diagram__endpoint {
+  padding-top: var(--vlan-cable);
+}
+
+.vlan-page .vlan-diagram__endpoint::before {
+  top: 0;
+}
+
+.vlan-page .vlan-diagram__trunk-port {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid var(--vlan-wire);
+  border-radius: 6px;
+  background: var(--vp-c-bg);
+  font-size: .8125rem;
+}
+
+.vlan-page .vlan-diagram__endpoint .vlan-diagram__switch {
+  padding-top: 0;
+}
+
 /* サブネットマスクとCIDR */
 .subnet-mask-cidr-page code {
   overflow-wrap: anywhere;
@@ -1528,7 +1807,7 @@
   margin: 14px 0 32px;
 }
 
-.home-page .kb-link-grid a {
+.home-page .kb-link-grid :is(a, .publication-unlinked) {
   display: flex;
   min-height: 78px;
   flex-direction: column;
@@ -1602,7 +1881,7 @@
   gap: 8px;
 }
 
-.home-page .kb-update-list a {
+.home-page .kb-update-list :is(a, .publication-unlinked) {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 3px 14px;
@@ -2718,7 +2997,7 @@
   margin: 20px 0 36px;
 }
 
-.related-pages a {
+.related-pages :is(a, .publication-unlinked) {
   min-width: 0;
   padding: 18px;
   border: 1px solid var(--vp-c-divider);
@@ -2755,6 +3034,39 @@
   color: var(--vp-c-text-2);
   font-size: .84rem;
   line-height: 1.6;
+}
+
+.publication-sidebar-title {
+  overflow-wrap: anywhere;
+}
+
+.publication-badge:is(span) {
+  display: inline-block;
+  width: fit-content;
+  margin: 4px 0 0;
+  padding: 1px 6px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 5px;
+  background: var(--vp-c-default-soft);
+  color: var(--vp-c-text-2);
+  font-size: .7rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.publication-unlinked:not(.publication-inline) {
+  min-width: 0;
+  color: var(--vp-c-text-2);
+  overflow-wrap: anywhere;
+}
+
+.kb-section-index > .publication-unlinked {
+  margin-block: 8px;
+}
+
+.publication-inline .publication-badge {
+  margin-inline-start: 6px;
 }
 
 /* DNS article additions */
@@ -2817,14 +3129,14 @@
   stroke: #d98984;
 }
 
-.dns-page .dns-scenario-grid {
+:is(.dns-page, .ports-page) .dns-scenario-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
   margin: 18px 0;
 }
 
-.dns-page .dns-scenario-grid .scenario-card {
+:is(.dns-page, .ports-page) .dns-scenario-grid .scenario-card {
   display: flex;
   height: 100%;
   flex-direction: column;
@@ -2832,21 +3144,21 @@
   padding: 22px 26px;
 }
 
-.dns-page .dns-scenario-grid .scenario-kicker {
+:is(.dns-page, .ports-page) .dns-scenario-grid .scenario-kicker {
   width: fit-content;
   align-self: flex-start;
   margin-bottom: 10px;
 }
 
-.dns-page .dns-scenario-grid .scenario-card h3 {
+:is(.dns-page, .ports-page) .dns-scenario-grid .scenario-card h3 {
   margin-bottom: 8px;
 }
 
-.dns-page .dns-scenario-grid .scenario-card > p:not(.scenario-kicker):not(.scenario-point) {
+:is(.dns-page, .ports-page) .dns-scenario-grid .scenario-card > p:not(.scenario-kicker):not(.scenario-point) {
   margin: 8px 0;
 }
 
-.dns-page .dns-scenario-grid .scenario-point {
+:is(.dns-page, .ports-page) .dns-scenario-grid .scenario-point {
   margin-top: auto;
   padding: 11px 14px;
 }
@@ -6441,6 +6753,42 @@
   .wsus-page .wsus-nav-standard > a {
     min-height: 144px;
   }
+
+  /* Keep the three-paragraph introduction and both nav rows in the first view. */
+  .wsus-page.ports-page .VPDoc {
+    padding-top: 16px;
+  }
+
+  .wsus-page.ports-page .port-intro {
+    margin-block: 8px;
+  }
+
+  .wsus-page.ports-page .port-intro > .article-summary {
+    margin-block: 4px;
+  }
+
+  .wsus-page.ports-page .wsus-meta-standard {
+    margin-block: 10px;
+  }
+
+  .wsus-page.ports-page .wsus-meta-standard > div {
+    padding-block: 4px;
+  }
+
+  .wsus-page.ports-page .wsus-nav-standard {
+    row-gap: 10px;
+    padding-block: 12px;
+  }
+
+  .wsus-page.ports-page .wsus-nav-standard > p {
+    margin-bottom: 0;
+  }
+
+  .wsus-page.ports-page .wsus-nav-standard > a {
+    min-height: 108px;
+    gap: 7px;
+    padding-block: 6px;
+  }
 }
 
 @media (min-width: 1101px) and (max-width: 1399px) {
@@ -6639,7 +6987,7 @@
     grid-template-columns: 1fr;
   }
 
-  .dns-page .dns-scenario-grid,
+  :is(.dns-page, .ports-page) .dns-scenario-grid,
   .dns-page .dns-server-types,
   .dns-page .dns-answer-flow__branches,
   .dns-page .dns-record-grid,

@@ -179,6 +179,6 @@ lastUpdated: false
 
 ## 関連ページ
 
-<div class="related-pages subnet-related-pages"><a href="./ip-address"><span>ネットワーク</span><strong>IPアドレス</strong><p>端末や通信先を識別するアドレスの基本</p></a><a href="./dhcp"><span>ネットワーク</span><strong>DHCP</strong><p>ネットワーク設定を自動配布する仕組み</p></a><a href="./routing"><span>ネットワーク</span><strong>ルーティング</strong><p>異なるネットワーク間の通信経路</p></a><a href="./basic-structure"><span>ネットワーク</span><strong>ネットワークの基本構成</strong><p>通信を支える機器と役割</p></a><a href="./dns"><span>ネットワーク</span><strong>DNS</strong><p>名前から接続先を調べる仕組み</p></a><div class="subnet-related-pending"><span>ネットワーク</span><strong>VLAN</strong><p>準備中</p></div></div>
+<div class="related-pages subnet-related-pages"><a href="./ip-address"><span>ネットワーク</span><strong>IPアドレス</strong><p>端末や通信先を識別するアドレスの基本</p></a><a href="./dhcp"><span>ネットワーク</span><strong>DHCP</strong><p>ネットワーク設定を自動配布する仕組み</p></a><a href="./routing"><span>ネットワーク</span><strong>ルーティング</strong><p>異なるネットワーク間の通信経路</p></a><a href="./basic-structure"><span>ネットワーク</span><strong>ネットワークの基本構成</strong><p>通信を支える機器と役割</p></a><a href="./dns"><span>ネットワーク</span><strong>DNS</strong><p>名前から接続先を調べる仕組み</p></a><a href="./vlan"><span>ネットワーク</span><strong>VLAN</strong><p>LANを論理的に分ける仕組み</p></a></div>
 
 <p class="registry-last-updated">最終更新：2026/11/16</p>

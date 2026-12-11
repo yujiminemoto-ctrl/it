@@ -45,11 +45,11 @@ pageClass: home-page
 
 <div class="kb-link-grid">
   <a href="./network/dns"><strong>DNS</strong><span>名前解決の仕組みと確認方法</span></a>
-  <a href="./windows/active-directory"><strong>Active Directory</strong><span>社内のユーザーと端末を管理する基盤</span></a>
+  <PublicationLink page="/windows/active-directory"><strong>Active Directory</strong><span>社内のユーザーと端末を管理する基盤</span></PublicationLink>
   <a href="./windows/gpo"><strong>グループポリシー</strong><span>端末設定を組織単位で適用する仕組み</span></a>
-  <a href="./cloud/microsoft-365"><strong>Microsoft 365</strong><span>クラウドサービス管理の全体像</span></a>
-  <a href="./cloud/intune"><strong>Microsoft Intune</strong><span>クラウドから端末を管理する仕組み</span></a>
-  <a href="./operations/troubleshooting"><strong>障害対応の基本</strong><span>症状と影響範囲から原因を切り分ける</span></a>
+  <PublicationLink page="/cloud/microsoft-365"><strong>Microsoft 365</strong><span>クラウドサービス管理の全体像</span></PublicationLink>
+  <PublicationLink page="/cloud/intune"><strong>Microsoft Intune</strong><span>クラウドから端末を管理する仕組み</span></PublicationLink>
+  <PublicationLink page="/operations/troubleshooting"><strong>障害対応の基本</strong><span>症状と影響範囲から原因を切り分ける</span></PublicationLink>
 </div>
 
 <div class="kb-home-columns">
@@ -57,10 +57,10 @@ pageClass: home-page
     <h2>目的から探す</h2>
     <ul class="kb-purpose-list">
       <li><a href="./network/">ネットワークの基礎を確認したい</a></li>
-      <li><a href="./windows/active-directory">ユーザーや端末の管理を理解したい</a></li>
-      <li><a href="./cloud/microsoft-365">Microsoft 365の担当に備えたい</a></li>
-      <li><a href="./operations/troubleshooting">問い合わせ対応の考え方を見直したい</a></li>
-      <li><a href="./glossary">知らない用語をすぐに確認したい</a></li>
+      <li><PublicationLink page="/windows/active-directory" inline>ユーザーや端末の管理を理解したい</PublicationLink></li>
+      <li><PublicationLink page="/cloud/microsoft-365" inline>Microsoft 365の担当に備えたい</PublicationLink></li>
+      <li><PublicationLink page="/operations/troubleshooting" inline>問い合わせ対応の考え方を見直したい</PublicationLink></li>
+      <li><PublicationLink page="/glossary" inline>知らない用語をすぐに確認したい</PublicationLink></li>
     </ul>
   </section>
   <section>
@@ -68,7 +68,7 @@ pageClass: home-page
     <div class="kb-update-list">
       <a href="./windows/wsus"><span>Windows・認証基盤</span><strong>WSUS</strong><time>現在の位置づけを追加</time></a>
       <a href="./network/dns"><span>ネットワーク</span><strong>DNS</strong><time>障害切り分けを整理</time></a>
-      <a href="./cloud/intune"><span>クラウド・端末管理</span><strong>Microsoft Intune</strong><time>基本ページを追加</time></a>
+      <PublicationLink page="/cloud/intune"><span>クラウド・端末管理</span><strong>Microsoft Intune</strong><time>基本ページを追加</time></PublicationLink>
     </div>
   </section>
 </div>

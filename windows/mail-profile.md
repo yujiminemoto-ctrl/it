@@ -130,6 +130,6 @@ lastUpdated: false
 
 ## 関連ページ
 
-<div class="related-pages"><a aria-disabled="true"><strong>メールアカウント設定</strong><p>準備中：受信・送信サーバー、ポート、暗号化、認証の基本</p></a><a aria-disabled="true"><strong>Outlookデータファイル</strong><p>準備中</p></a><a href="../cloud/microsoft-365"><strong>Microsoft 365</strong><p>クラウドサービスとアカウントの基本</p></a><a aria-disabled="true"><strong>Microsoft Entra ID</strong><p>準備中</p></a><a href="../operations/troubleshooting"><strong>Windowsトラブルシューティング</strong><p>原因を順番に切り分ける方法</p></a><a href="../network/dns"><strong>DNS</strong><p>メールサービスへの名前解決を確認する基本</p></a></div>
+<div class="related-pages"><PublicationLink page="/windows/mail-account-settings"><strong>メールアカウント設定</strong><p>受信・送信サーバー、ポート、暗号化、認証の基本</p></PublicationLink><PublicationLink page="/windows/outlook-data-files"><strong>Outlookデータファイル</strong></PublicationLink><PublicationLink page="/cloud/microsoft-365"><strong>Microsoft 365</strong><p>クラウドサービスとアカウントの基本</p></PublicationLink><PublicationLink page="/cloud/entra-id"><strong>Microsoft Entra ID</strong></PublicationLink><PublicationLink page="/operations/troubleshooting"><strong>Windowsトラブルシューティング</strong><p>原因を順番に切り分ける方法</p></PublicationLink><a href="../network/dns"><strong>DNS</strong><p>メールサービスへの名前解決を確認する基本</p></a></div>
 
 <p class="registry-last-updated">最終更新：2026/10/29</p>

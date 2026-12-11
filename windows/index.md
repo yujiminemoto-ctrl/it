@@ -3,8 +3,8 @@
 <div class="lesson-lead">社内のユーザー、端末、設定、更新をどのように管理するかを扱うカテゴリです。必要なテーマから選んで確認してください。</div>
 
 <div class="kb-section-index">
-  <a href="./active-directory"><strong>Active Directory</strong><span>ユーザーや端末を一元管理する認証基盤</span></a>
-  <a href="./ad-objects"><strong>OU・ユーザー・グループ</strong><span>管理対象を整理し、権限を割り当てる基本単位</span></a>
+  <PublicationLink page="/windows/active-directory"><strong>Active Directory</strong><span>ユーザーや端末を一元管理する認証基盤</span></PublicationLink>
+  <PublicationLink page="/windows/ad-objects"><strong>OU・ユーザー・グループ</strong><span>管理対象を整理し、権限を割り当てる基本単位</span></PublicationLink>
   <a href="./gpo"><strong>グループポリシー</strong><span>Windows端末の設定をまとめて適用する仕組み</span></a>
   <a href="./registry"><strong>レジストリ</strong><span>Windowsの設定情報を確認するための基礎</span></a>
   <a href="./administrator-privileges"><strong>管理者権限</strong><span>Windowsの管理権限と安全な使い方</span></a>
@@ -18,6 +18,10 @@
   <a href="./mail-profile"><strong>メールプロファイルの作成</strong><span>クラシック Outlookでプロファイルとメールアカウントを設定する基本手順</span></a>
   <a href="./windows-update"><strong>Windows Update</strong><span>Windowsを安全・安定した状態に保つ更新の基本</span></a>
   <a href="./wsus"><strong>WSUS</strong><span>Windows更新プログラムを社内で管理する仕組み</span></a>
+  <PublicationLink page="/windows/tpm"><strong>TPM</strong></PublicationLink>
+  <PublicationLink page="/windows/event-log-investigation"><strong>Windowsログの詳細調査</strong></PublicationLink>
+  <PublicationLink page="/windows/mail-account-settings"><strong>メールアカウント設定</strong></PublicationLink>
+  <PublicationLink page="/windows/outlook-data-files"><strong>Outlookデータファイル</strong></PublicationLink>
 </div>
 
 ## このカテゴリで意識すること

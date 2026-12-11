@@ -576,3 +576,11 @@ Do not optimize only for visual appearance.
 
 Prioritize usability.
 
+## 知識ページの公開管理
+
+- 新規知識ページは原則 `draft` で開始し、本文のないテーマは `planned` とする。
+- Markdownの存在だけで完成と判断しない。正式レビューの明示的な承認なしに `published` へ変更しない。
+- 状態は `.vitepress/publication.mjs` の定義で管理し、公開状態とリンクの整合性を確認する。
+- `npm run docs:dev` で原稿を確認し、`npm run docs:build` の正式成果物には未完成本文を含めない。
+- 詳細は `developer/publication.md` を参照する。
+

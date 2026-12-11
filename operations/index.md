@@ -3,7 +3,7 @@
 <div class="lesson-lead">日常の問い合わせ、障害の切り分け、変更作業など、技術分野を横断して必要になる実務の考え方を扱います。</div>
 
 <div class="kb-section-index">
-  <a href="./troubleshooting"><strong>障害対応の基本</strong><span>症状、影響範囲、変更点から原因を順序立てて確認する</span></a>
+  <PublicationLink page="/operations/troubleshooting"><strong>障害対応の基本</strong><span>症状、影響範囲、変更点から原因を順序立てて確認する</span></PublicationLink>
   <a href="../guide/admin-mindset"><strong>社内IT担当者の考え方</strong><span>安全な変更、記録、利用者への説明で意識すること</span></a>
 </div>
 

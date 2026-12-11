@@ -174,6 +174,6 @@ lastUpdated: false
 
 ## 関連ページ
 
-<div class="related-pages routing-related-pages"><a href="./ip-address"><span>ネットワーク</span><strong>IPアドレス</strong><p>同じネットワークか判断するための基礎</p></a><a href="./basic-structure"><span>ネットワーク</span><strong>ネットワークの基本構成</strong><p>通信を支える機器と役割</p></a><a href="./dhcp"><span>ネットワーク</span><strong>DHCP</strong><p>ネットワーク設定を自動配布する仕組み</p></a><a href="./dns"><span>ネットワーク</span><strong>DNS</strong><p>名前から接続先を調べる仕組み</p></a><div class="routing-related-pending"><span>運用・障害対応</span><strong>ネットワークトラブルシューティング</strong><p>準備中</p></div></div>
+<div class="related-pages routing-related-pages"><a href="./ip-address"><span>ネットワーク</span><strong>IPアドレス</strong><p>同じネットワークか判断するための基礎</p></a><a href="./basic-structure"><span>ネットワーク</span><strong>ネットワークの基本構成</strong><p>通信を支える機器と役割</p></a><a href="./dhcp"><span>ネットワーク</span><strong>DHCP</strong><p>ネットワーク設定を自動配布する仕組み</p></a><a href="./dns"><span>ネットワーク</span><strong>DNS</strong><p>名前から接続先を調べる仕組み</p></a><PublicationLink page="/network/network-troubleshooting"><span>運用・障害対応</span><strong>ネットワークトラブルシューティング</strong></PublicationLink></div>
 
 <p class="routing-last-updated">最終更新：2026/09/06</p>

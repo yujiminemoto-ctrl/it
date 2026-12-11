@@ -128,6 +128,6 @@ lastUpdated: false
 
 ## 関連ページ
 
-<div class="related-pages"><a href="./administrator-privileges"><strong>管理者権限</strong><p>安全に管理作業を行うための基本</p></a><a href="./gpo"><strong>グループポリシー</strong><p>Windows端末の設定をまとめて管理する仕組み</p></a><a href="./windows-update"><strong>Windows Update</strong><p>更新前後に端末の状態を確認する基本</p></a><a aria-disabled="true"><strong>TPM</strong><p>準備中</p></a><a href="../cloud/intune"><strong>Microsoft Intune</strong><p>管理対象端末の設定と状態を管理する仕組み</p></a><a href="../operations/troubleshooting"><strong>Windowsトラブルシューティング</strong><p>問題の原因を順番に切り分ける方法</p></a></div>
+<div class="related-pages"><a href="./administrator-privileges"><strong>管理者権限</strong><p>安全に管理作業を行うための基本</p></a><a href="./gpo"><strong>グループポリシー</strong><p>Windows端末の設定をまとめて管理する仕組み</p></a><a href="./windows-update"><strong>Windows Update</strong><p>更新前後に端末の状態を確認する基本</p></a><PublicationLink page="/windows/tpm"><strong>TPM</strong></PublicationLink><PublicationLink page="/cloud/intune"><strong>Microsoft Intune</strong><p>管理対象端末の設定と状態を管理する仕組み</p></PublicationLink><PublicationLink page="/operations/troubleshooting"><strong>Windowsトラブルシューティング</strong><p>問題の原因を順番に切り分ける方法</p></PublicationLink></div>
 
 <p class="registry-last-updated">最終更新：2026/10/07</p>

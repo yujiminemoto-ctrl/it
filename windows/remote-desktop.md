@@ -124,6 +124,6 @@ lastUpdated: false
 
 ## 関連ページ
 
-<div class="related-pages"><a href="../network/ip-address"><strong>IPアドレス</strong><p>接続先を識別するための基本</p></a><a href="../network/dns"><strong>DNS</strong><p>PC名からIPアドレスを調べる仕組み</p></a><a href="../network/basic-structure"><strong>ネットワークの基本構成</strong><p>接続経路と機器の役割</p></a><a href="./administrator-privileges"><strong>管理者権限</strong><p>接続後の権限と安全な使い方</p></a><a aria-disabled="true"><strong>Windowsファイアウォール</strong><p>準備中</p></a><a aria-disabled="true"><strong>VPN</strong><p>準備中</p></a></div>
+<div class="related-pages"><a href="../network/ip-address"><strong>IPアドレス</strong><p>接続先を識別するための基本</p></a><a href="../network/dns"><strong>DNS</strong><p>PC名からIPアドレスを調べる仕組み</p></a><a href="../network/basic-structure"><strong>ネットワークの基本構成</strong><p>接続経路と機器の役割</p></a><a href="./administrator-privileges"><strong>管理者権限</strong><p>接続後の権限と安全な使い方</p></a><a href="../network/firewall#windows-firewall"><strong>Windowsファイアウォール</strong><p>受信の規則と通信状態の確認方法</p></a><PublicationLink page="/network/vpn"><strong>VPN</strong></PublicationLink></div>
 
 <p class="registry-last-updated">最終更新：2026/09/29</p>

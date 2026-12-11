@@ -119,6 +119,6 @@ lastUpdated: false
 
 ## 関連ページ
 
-<div class="related-pages"><a href="./active-directory"><span>Windows・認証基盤</span><strong>Active Directory</strong><p>ユーザー、コンピューター、OUを管理する基盤</p></a><a href="./ad-objects"><span>Windows・認証基盤</span><strong>OU・ユーザー・グループ</strong><p>GPOの適用範囲を設計するための基本</p></a><a href="../cloud/intune"><span>クラウド・端末管理</span><strong>Microsoft Intune</strong><p>クラウドから端末設定を管理する仕組み</p></a></div>
+<div class="related-pages"><PublicationLink page="/windows/active-directory"><span>Windows・認証基盤</span><strong>Active Directory</strong><p>ユーザー、コンピューター、OUを管理する基盤</p></PublicationLink><PublicationLink page="/windows/ad-objects"><span>Windows・認証基盤</span><strong>OU・ユーザー・グループ</strong><p>GPOの適用範囲を設計するための基本</p></PublicationLink><PublicationLink page="/cloud/intune"><span>クラウド・端末管理</span><strong>Microsoft Intune</strong><p>クラウドから端末設定を管理する仕組み</p></PublicationLink></div>
 
 <p class="gpo-last-updated">最終更新：2026/08/03</p>
